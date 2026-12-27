@@ -6,9 +6,9 @@ Map-level archive directory for the 4K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 22 |
-| Archived PBs | 24 |
-| Latest Update | 2026-12-26 |
+| Maps | 23 |
+| Archived PBs | 25 |
+| Latest Update | 2026-12-27 |
 
 ## Structure
 

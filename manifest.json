@@ -1,7 +1,7 @@
 {
   "category": 13,
   "categoryName": "4K Run",
-  "updatedAt": "2026-12-27T00:00:00.472Z",
+  "updatedAt": "2026-12-27T12:00:00.492Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -98,6 +98,12 @@
       "best": 2716,
       "at": "2026-08-13T14:42:28.000Z",
       "manifest": "maps/speedrun_replay_return/manifest.json"
+    },
+    "speedrun_stref_amazon": {
+      "n": 1,
+      "best": 4573,
+      "at": "2026-12-27T11:06:19.000Z",
+      "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "speedrun_hearts": {
       "n": 1,
