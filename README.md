@@ -6,9 +6,9 @@ Personal best demo archive for the 4K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 20 |
-| Archived PBs | 22 |
-| Latest Update | 2026-11-16 |
+| Maps | 22 |
+| Archived PBs | 24 |
+| Latest Update | 2026-12-26 |
 
 ## Structure
 

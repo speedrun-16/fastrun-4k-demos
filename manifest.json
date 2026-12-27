@@ -1,7 +1,7 @@
 {
   "category": 13,
   "categoryName": "4K Run",
-  "updatedAt": "2026-11-16T18:00:01.322Z",
+  "updatedAt": "2026-12-27T00:00:00.472Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -45,6 +45,12 @@
       "at": "2026-05-10T10:02:00Z",
       "manifest": "maps/speedrun_pool_simple/manifest.json"
     },
+    "deathrun_3dust_1": {
+      "n": 1,
+      "best": 3238,
+      "at": "2026-12-26T21:03:49.000Z",
+      "manifest": "maps/deathrun_3dust_1/manifest.json"
+    },
     "speedrun_record": {
       "n": 1,
       "best": 2432,
@@ -56,6 +62,12 @@
       "best": 1367,
       "at": "2026-06-01T16:24:22Z",
       "manifest": "maps/speedrun_1000fps_battle/manifest.json"
+    },
+    "deathrun_projetocs2": {
+      "n": 1,
+      "best": 4224,
+      "at": "2026-12-26T20:21:18.000Z",
+      "manifest": "maps/deathrun_projetocs2/manifest.json"
     },
     "speedrun_evidenz2": {
       "n": 1,
