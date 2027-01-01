@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_r3x",
+  "updatedAt": "2027-01-01T18:00:00.717Z",
+  "runs": [
+    {
+      "uid": "Q842NOXKG",
+      "rid": 103562,
+      "hash": "aba353adf75e941081f9939c1bda47f4e052ecc4171d9aab1560a97dcbc33435",
+      "t": 5014,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2027-01-01T15:04:32.000Z",
+      "zip": "00005014_STEAM_0_1_87291981_20270101-150432.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_r3x-20270101-#Q842NOXKG.dem",
+          "off": 66,
+          "size": 66710
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_r3x-20270101-#Q842NOXKG.analysis.json",
+          "off": 66852,
+          "size": 16376
+        },
+        {
+          "type": "replay",
+          "name": "103562.replay.xz",
+          "off": 83274,
+          "size": 16768
+        }
+      ]
+    }
+  ]
+}
