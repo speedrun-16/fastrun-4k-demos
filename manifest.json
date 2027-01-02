@@ -1,7 +1,7 @@
 {
   "category": 13,
   "categoryName": "4K Run",
-  "updatedAt": "2027-01-01T18:00:00.717Z",
+  "updatedAt": "2027-01-02T12:00:00.054Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -128,6 +128,12 @@
       "best": 9040,
       "at": "2026-11-16T17:04:49.000Z",
       "manifest": "maps/speedrun_df_kool_mini7/manifest.json"
+    },
+    "speedrun_gladiel_beta1": {
+      "n": 1,
+      "best": 11886,
+      "at": "2027-01-02T11:14:30.000Z",
+      "manifest": "maps/speedrun_gladiel_beta1/manifest.json"
     },
     "deathrun_rock-n-run_remix": {
       "n": 1,
